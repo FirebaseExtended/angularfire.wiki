@@ -1,5 +1,7 @@
 ![The easiest way to wire up a backend for your Angular app.](http://angularfire.com/img/afire-logo.png)
 
+##[Build a chat app in just 30 lines of code!](http://angularfire.com/index.html)
+
 ####Rapid Development
 AngularFire is built to make sure you can write your app as quickly as possible. There's no backend code to write or servers to set up, just start writing your frontend code and focus on building a great experience.
 
