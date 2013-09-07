@@ -10,8 +10,13 @@ Choose between an easy to use implicit sync API that will automatically keep all
 Synchronizing and persisting user or app data in realtime is a breeze with AngularFire's 3-way data binding. It's never been easier to extend Angular's quintessential 2-way data binding concept to the server.
 
 [AngularFire Home](http://angularfire.com/)
+
 [Quickstart - Get up and running in minutes.](http://angularfire.com/quickstart.html)
+
 [Tutorial - Build a Sample App in 5 Minutes »](http://angularfire.com/tutorial/)
+
 [Documentation - Learn how to use AngularFire.](http://angularfire.com/documentation.html)
+
 [Showcase - Check out apps built with AngularFire](http://angularfire.com/showcase.html)
+
 [Annotated Source](http://angularfire.com/source.html)
