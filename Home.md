@@ -1,5 +1,3 @@
-![The easiest way to wire up a backend for your Angular app.](http://angularfire.com/img/afire-logo.png)
-
 ##[Build a chat app in just 30 lines of code!](http://angularfire.com/index.html)
 
 ####Rapid Development
