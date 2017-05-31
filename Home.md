@@ -19,4 +19,4 @@ Synchronizing and persisting user or app data in realtime is a breeze with Angul
 
 [Showcase - Check out apps built with AngularFire](http://angularfire.com/showcase.html)
 
-[Annotated Source](http://angularfire.com/source.html)  test
+[Annotated Source](http://angularfire.com/source.html) 
